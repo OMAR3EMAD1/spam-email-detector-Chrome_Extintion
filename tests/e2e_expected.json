@@ -1,0 +1,14 @@
+{
+ "spam-prize": {
+  "p_spam": 0.9926508338265277,
+  "label": "SPAM"
+ },
+ "ham-work": {
+  "p_spam": 0.046503704287068404,
+  "label": "NOT SPAM"
+ },
+ "borderline-promo": {
+  "p_spam": 0.3368848286791919,
+  "label": "NOT SPAM"
+ }
+}

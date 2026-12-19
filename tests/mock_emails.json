@@ -1,0 +1,11 @@
+[
+  {"name": "spam-prize", "expect": "SPAM",
+   "subject": "WINNER!! Claim your FREE prize now",
+   "paragraphs": ["You have been selected as a winner of a £1000 cash prize.", "Text WIN to 80082 or call 09061701461 now to claim your free reward. Urgent! Offer ends today. Reply STOP to opt out.", "Visit www.prize-claim.example to claim."]},
+  {"name": "ham-work", "expect": "NOT SPAM",
+   "subject": "Meeting tomorrow",
+   "paragraphs": ["Hi Sam,", "Can we move the project review to 3pm? I will send the notes afterwards and then come by your desk later.", "Thanks, Omar"]},
+  {"name": "borderline-promo", "expect": null,
+   "subject": "Your order has shipped",
+   "paragraphs": ["Good news, your order #48213 is on its way and will arrive within 3 days.", "Track your parcel online. Customer service is available by phone if you need help with delivery."]}
+]

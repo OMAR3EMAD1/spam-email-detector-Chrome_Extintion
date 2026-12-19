@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spam Email Detector</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="stripe" aria-hidden="true"></div>
+  <main class="app">
+    <header class="brand">
+      <img src="icons/icon48.png" alt="" width="28" height="28">
+      <h1>Spam Email Detector</h1>
+    </header>
+
+    <p id="hint" class="hint">Checking this tab…</p>
+    <button id="action" class="btn" type="button" disabled>
+      <span class="spinner" aria-hidden="true"></span>
+      <span id="action-label">Check email</span>
+    </button>
+
+    <p id="error" class="error" role="alert" hidden></p>
+
+    <section id="result" class="result" aria-live="polite" hidden>
+      <blockquote id="subject" class="subject"></blockquote>
+
+      <p id="verdict" class="verdict"></p>
+      <p class="confidence"><strong id="confidence"></strong> confidence</p>
+
+      <div class="meter" id="meter" role="meter" aria-valuemin="0" aria-valuemax="100" aria-label="Spam probability">
+        <div class="zone zone-ham"></div>
+        <div class="zone zone-spam"></div>
+        <div class="pin" id="pin"></div>
+      </div>
+      <div class="meter-ends"><span>Not spam</span><span>Spam</span></div>
+
+      <p id="note" class="note" hidden></p>
+
+      <div id="drivers" class="drivers"></div>
+
+      <p class="caveat">Trained on text messages, so it can miss phishing emails. Don't click links you don't trust.</p>
+    </section>
+
+    <p class="privacy">Checked on your device. Nothing is uploaded or saved.</p>
+  </main>
+  <script src="classifier.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
